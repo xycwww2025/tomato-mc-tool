@@ -1,0 +1,31 @@
+# Tomato Native symbol-derived function candidates
+#
+# Source: Rust legacy-mangled symbols and adjacent strings in the PE file.
+# These are names only; signatures, visibility, and exact behavior require
+# DWARF parsing, disassembly, or the original Rust source.
+
+main
+selftest
+session
+session_id
+Conn::read_packet
+Conn::send
+run_command
+run_commands
+is_op
+save_ops
+send_chat
+send_commands
+send_abilities
+send_around
+broadcast
+broadcast_block
+check_chunk
+check_text_component
+find_spawn
+height_at
+block_id
+item_to_block
+put_bitset
+put_str
+ctp

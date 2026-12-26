@@ -1,0 +1,27 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Local executable and archive artifacts
+/*.exe
+/*.zip
+/*.7z
+/*.rar
+
+# Runtime server data and sensitive local configuration
+/ops.txt
+/server.properties
+/world/
+/*.dat
+/*.dat_old
+/*.mca
+/*.mcr
+/*.nbt
+/*.log
+/logs/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
